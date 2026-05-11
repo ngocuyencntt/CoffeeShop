@@ -52,7 +52,7 @@ namespace CoffeeShop.Migrations
                         new
                         {
                             Id = 1,
-                            Detail = "Name product",
+                            Detail = "Lorem ipsum dolor sit amet, consectetur adipiscing\r\n                            elit. Proin euismod, velit vel bibendum bibendum, quam velit dictum nibh, quis facilisis\r\n                            lorem sem eget ante. Aliquam erat volutpat. Integer id semper leo. Sed tincidunt enim eget\r\n                            nulla varius, et tincidunt mauris ornare. Sed aliquet aliquet risus, vitae accumsan ligula\r\n                            congue eu. Sed euismod, risus a faucibus tempus, est erat malesuada augue, euismod euismod\r\n                            massa quam a magna. Integer id ante id ipsum tincidunt bibendum. Sed euismod, risus a\r\n                            faucibus tempus, est erat malesuada augue, euismod euismod massa quam a magna.",
                             ImageUrl = "https://insanelygoodrecipes.com/wp-content/uploads/2020/07/Cup-Of-Creamy-Coffee-1024x536.webp",
                             IsTrendingProduct = false,
                             Name = "America",
@@ -61,7 +61,7 @@ namespace CoffeeShop.Migrations
                         new
                         {
                             Id = 2,
-                            Detail = "Vietnamese product",
+                            Detail = "Lorem ipsum dolor sit amet, consectetur adipiscing\r\n                            elit. Proin euismod, velit vel bibendum bibendum, quam velit dictum nibh, quis facilisis\r\n                            lorem sem eget ante. Aliquam erat volutpat. Integer id semper leo. Sed tincidunt enim eget\r\n                            nulla varius, et tincidunt mauris ornare. Sed aliquet aliquet risus, vitae accumsan ligula\r\n                            congue eu. Sed euismod, risus a faucibus tempus, est erat malesuada augue, euismod euismod\r\n                            massa quam a magna. Integer id ante id ipsum tincidunt bibendum. Sed euismod, risus a\r\n                            faucibus tempus, est erat malesuada augue, euismod euismod massa quam a magna.",
                             ImageUrl = "https://insanelygoodrecipes.com/wp-content/uploads/2020/07/Cup-Of-Creamy-Coffee-1024x536.webp",
                             IsTrendingProduct = false,
                             Name = "Vietnam",
@@ -70,7 +70,7 @@ namespace CoffeeShop.Migrations
                         new
                         {
                             Id = 3,
-                            Detail = "UK product",
+                            Detail = "Lorem ipsum dolor sit amet, consectetur adipiscing\r\n                            elit. Proin euismod, velit vel bibendum bibendum, quam velit dictum nibh, quis facilisis\r\n                            lorem sem eget ante. Aliquam erat volutpat. Integer id semper leo. Sed tincidunt enim eget\r\n                            nulla varius, et tincidunt mauris ornare. Sed aliquet aliquet risus, vitae accumsan ligula\r\n                            congue eu. Sed euismod, risus a faucibus tempus, est erat malesuada augue, euismod euismod\r\n                            massa quam a magna. Integer id ante id ipsum tincidunt bibendum. Sed euismod, risus a\r\n                            faucibus tempus, est erat malesuada augue, euismod euismod massa quam a magna.",
                             ImageUrl = "https://insanelygoodrecipes.com/wp-content/uploads/2020/07/Cup-Of-Creamy-Coffee-1024x536.webp",
                             IsTrendingProduct = false,
                             Name = "United Kingdom",
@@ -79,7 +79,7 @@ namespace CoffeeShop.Migrations
                         new
                         {
                             Id = 4,
-                            Detail = "India product",
+                            Detail = "Lorem ipsum dolor sit amet, consectetur adipiscing\r\n                            elit. Proin euismod, velit vel bibendum bibendum, quam velit dictum nibh, quis facilisis\r\n                            lorem sem eget ante. Aliquam erat volutpat. Integer id semper leo. Sed tincidunt enim eget\r\n                            nulla varius, et tincidunt mauris ornare. Sed aliquet aliquet risus, vitae accumsan ligula\r\n                            congue eu. Sed euismod, risus a faucibus tempus, est erat malesuada augue, euismod euismod\r\n                            massa quam a magna. Integer id ante id ipsum tincidunt bibendum. Sed euismod, risus a\r\n                            faucibus tempus, est erat malesuada augue, euismod euismod massa quam a magna.",
                             ImageUrl = "https://insanelygoodrecipes.com/wp-content/uploads/2020/07/Cup-Of-Creamy-Coffee-1024x536.webp",
                             IsTrendingProduct = false,
                             Name = "India",
@@ -88,7 +88,7 @@ namespace CoffeeShop.Migrations
                         new
                         {
                             Id = 5,
-                            Detail = "Russian product",
+                            Detail = "Lorem ipsum dolor sit amet, consectetur adipiscing\r\n                            elit. Proin euismod, velit vel bibendum bibendum, quam velit dictum nibh, quis facilisis\r\n                            lorem sem eget ante. Aliquam erat volutpat. Integer id semper leo. Sed tincidunt enim eget\r\n                            nulla varius, et tincidunt mauris ornare. Sed aliquet aliquet risus, vitae accumsan ligula\r\n                            congue eu. Sed euismod, risus a faucibus tempus, est erat malesuada augue, euismod euismod\r\n                            massa quam a magna. Integer id ante id ipsum tincidunt bibendum. Sed euismod, risus a\r\n                            faucibus tempus, est erat malesuada augue, euismod euismod massa quam a magna.",
                             ImageUrl = "https://insanelygoodrecipes.com/wp-content/uploads/2020/07/Cup-Of-Creamy-Coffee-1024x536.webp",
                             IsTrendingProduct = false,
                             Name = "Russian",
@@ -97,7 +97,7 @@ namespace CoffeeShop.Migrations
                         new
                         {
                             Id = 6,
-                            Detail = "France product",
+                            Detail = "Lorem ipsum dolor sit amet, consectetur adipiscing\r\n                            elit. Proin euismod, velit vel bibendum bibendum, quam velit dictum nibh, quis facilisis\r\n                            lorem sem eget ante. Aliquam erat volutpat. Integer id semper leo. Sed tincidunt enim eget\r\n                            nulla varius, et tincidunt mauris ornare. Sed aliquet aliquet risus, vitae accumsan ligula\r\n                            congue eu. Sed euismod, risus a faucibus tempus, est erat malesuada augue, euismod euismod\r\n                            massa quam a magna. Integer id ante id ipsum tincidunt bibendum. Sed euismod, risus a\r\n                            faucibus tempus, est erat malesuada augue, euismod euismod massa quam a magna.",
                             ImageUrl = "https://insanelygoodrecipes.com/wp-content/uploads/2020/07/Cup-Of-Creamy-Coffee-1024x536.webp",
                             IsTrendingProduct = false,
                             Name = "France",

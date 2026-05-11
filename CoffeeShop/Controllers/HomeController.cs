@@ -1,21 +1,21 @@
-using System.Diagnostics;
 using CoffeeShop.Models;
+using CoffeeShop.Models.Interfaces;
 using Microsoft.AspNetCore.Mvc;
+using System.Diagnostics;
 
 namespace CoffeeShop.Controllers
 {
     public class HomeController : Controller
     {
-        private readonly ILogger<HomeController> _logger;
-
-        public HomeController(ILogger<HomeController> logger)
+        private readonly IProductRepository _productRepository;
+        public HomeController(ILogger<HomeController> logger, IProductRepository productRepository)
         {
-            _logger = logger;
+            _productRepository = productRepository;
         }
 
         public IActionResult Index()
         {
-            return View();
+            return View(_productRepository.GetTrendingProducts());
         }
 
         public IActionResult Privacy()

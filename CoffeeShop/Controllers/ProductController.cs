@@ -20,5 +20,14 @@ namespace CoffeeShop.Controllers
         {
             return View(_productRepository.GetAllProducts());
         }
+        public IActionResult Detail(int id)
+        {
+            var product = _productRepository.GetProductDetail(id);
+            if(product !=null)
+            {
+                return View(product);
+            }
+            return NotFound();
+        }
     }
 }
