@@ -1,13 +1,12 @@
 ﻿using CoffeeShop.Models.Interfaces;
-using CoffeeShop.Models.Interfaces;
 using Microsoft.AspNetCore.Mvc;
 
 namespace CoffeeShop.Controllers
 {
     public class ShoppingCartController : Controller
     {
-        private IShoppingCartRepository shoppingCartRepository;
-        private IProductRepository productRepository;
+        private readonly IShoppingCartRepository shoppingCartRepository;
+        private readonly IProductRepository productRepository;
 
         public ShoppingCartController(IShoppingCartRepository shoppingCartRepository, IProductRepository productRepository)
         {

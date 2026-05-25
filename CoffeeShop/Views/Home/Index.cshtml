@@ -1,30 +1,44 @@
-﻿<section data-bs-version="5.1" class="header18 cid-tsEQyIZRcx mbr-fullscreen mbr-parallax-background"
+﻿@model IEnumerable<CoffeeShop.Models.Product>
+@{
+    ViewData["Title"] = "Home";
+}
+
+<section data-bs-version="5.1" class="header18 cid-tsEQyIZRcx mbr-fullscreen mbr-parallax-background"
          id="header18-1">
+
     <div class="mbr-overlay"
          style="opacity:0.9; background-image: url('https://images.unsplash.com/photo-1580933073521-dc49ac0d4e6a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2000&q=80');">
     </div>
-    <div class="mbr-overlay" style="opacity: 0.7; background-color: rgb(0, 0, 0);"></div>
+
+    <div class="mbr-overlay"
+         style="opacity: 0.7; background-color: rgb(0, 0, 0);">
+    </div>
+
     <div class="align-center container">
         <div class="row justify-content-center">
             <div class="col-12 col-lg-10">
+
                 <h1 class="mbr-section-title mbr-fonts-style mbr-white mb-3 display-1">
-                    <strong>
-                        The daily grind
-                        coffee house
-                    </strong>
+                    <strong>The daily grind coffee house</strong>
                 </h1>
 
                 <p class="mbr-text mbr-fonts-style mbr-white display-7">
                     Where every cup is a fresh brew of perfection
                 </p>
-                <a class="btn btn-primary display-4" asp-controller="Product" asp-action="Shop">
-                    <span class="mobi-mbri mobi-mbri-shopping-bag mbr-iconfont mbr-iconfont-btn"></span>
-                    Shop now&nbsp;
-                </a>
+
+                <div class="mbr-section-btn mt-3">
+                    <a class="btn btn-primary display-4"
+                       asp-controller="Product"
+                       asp-action="Shop">
+                        <span class="mobi-mbri mobi-mbri-shopping-bag mbr-iconfont mbr-iconfont-btn"></span>
+                        Shop now
+                    </a>
                 </div>
+
             </div>
         </div>
     </div>
+
 </section>
 
 <section data-bs-version="5.1" class="content2 cid-tsEQSCqggh" id="content2-2">
@@ -33,140 +47,11 @@
             <h4 class="mbr-section-title mbr-fonts-style align-center mb-0 display-2">
                 <strong>Top Selling</strong>
             </h4>
+
             <h5 class="mbr-section-subtitle mbr-fonts-style align-center mb-0 mt-2 display-5">
-                Make your mornings
-                better with our top-selling product.
+                Make your mornings better with our top-selling product.
             </h5>
         </div>
-        <div class="row mt-4">
-            <div class="item features-image сol-12 col-md-6 col-lg-4">
-                <div class="item-wrapper">
-                    <div class="item-img">
-                        <img src="assets/images/jeremy-yap-jn-hagwe4yw-unsplash-815x1223.jpg" alt="Coffee Shop"
-                             title="">
-                    </div>
-                    <div class="item-content">
 
-                        <h6 class="item-subtitle mbr-fonts-style mt-1 display-7">
-                            <strong>
-                                Black Diamond
-                                Coffee
-                            </strong>
-                        </h6>
-                        <p class="mbr-text mbr-fonts-style mt-3 display-7">25 $</p>
-                    </div>
-                    <div class="mbr-section-btn item-footer mt-2">
-                        <a href=""
-                           class="btn item-btn btn-primary display-4" target="_self">
-                            <span class="mbrib-cart-add mbr-iconfont mbr-iconfont-btn"></span>Add to cart
-                        </a>
-                    </div>
-                </div>
-            </div>
-            <div class="item features-image сol-12 col-md-6 col-lg-4">
-                <div class="item-wrapper">
-                    <div class="item-img">
-                        <img src="assets/images/nathan-dumlao-nbjho6wmrww-unsplash-815x1223.jpg" alt="Coffee Shop"
-                             title="">
-                    </div>
-                    <div class="item-content">
-
-                        <h6 class="item-subtitle mbr-fonts-style mt-1 display-7">
-                            <strong>The Roasted Bean</strong>
-                        </h6>
-                        <p class="mbr-text mbr-fonts-style mt-3 display-7">
-                            35 $<br>
-                        </p>
-                    </div>
-                    <div class="mbr-section-btn item-footer mt-2">
-                        <a href=""
-                           class="btn btn-primary item-btn display-4" target="_self">
-                            <span class="mbrib-cart-add mbr-iconfont mbr-iconfont-btn"><br></span>Add to cart<br>
-                        </a>
-                    </div>
-                </div>
-            </div>
-            <div class="item features-image сol-12 col-md-6 col-lg-4">
-                <div class="item-wrapper">
-                    <div class="item-img">
-                        <img src="assets/images/mohammad-amirahmadi-tk2ifgn60xo-unsplash-815x1019.jpg"
-                             alt="Coffee Shop" title="">
-                    </div>
-                    <div class="item-content">
-
-                        <h6 class="item-subtitle mbr-fonts-style mt-1 display-7">
-                            <strong>Beanery Espressp</strong>
-                        </h6>
-                        <p class="mbr-text mbr-fonts-style mt-3 display-7">45 $</p>
-                    </div>
-                    <div class="mbr-section-btn item-footer mt-2">
-                        <a href=""
-                           class="btn btn-primary item-btn display-4" target="_self">
-                            <span class="mbrib-cart-add mbr-iconfont mbr-iconfont-btn"></span>Add to cart&nbsp;
-                        </a>
-                    </div>
-                </div>
-            </div>
-            <div class="item features-image сol-12 col-md-6 col-lg-4">
-                <div class="item-wrapper">
-                    <div class="item-img">
-                        <img src="assets/images/anna-bratiychuk-3w2aurzeesu-unsplash-815x1223.jpg" alt="Coffee Shop"
-                             title="" data-slide-to="3" data-bs-slide-to="4">
-                    </div>
-                    <div class="item-content">
-
-                        <h6 class="item-subtitle mbr-fonts-style mt-1 display-7"><strong>Americano</strong></h6>
-                        <p class="mbr-text mbr-fonts-style mt-3 display-7">25 $</p>
-                    </div>
-                    <div class="mbr-section-btn item-footer mt-2">
-                        <a href=""
-                           class="btn btn-primary item-btn display-4" target="_self">
-                            <span class="mbrib-cart-add mbr-iconfont mbr-iconfont-btn"></span>Add to cart&nbsp;
-                        </a>
-                    </div>
-                </div>
-            </div>
-            <div class="item features-image сol-12 col-md-6 col-lg-4">
-                <div class="item-wrapper">
-                    <div class="item-img">
-                        <img src="assets/images/tetiana-shyshkina-4lqjr8gu-bg-unsplash-815x1222.jpg"
-                             alt="Coffee Shop" title="" data-slide-to="4" data-bs-slide-to="5">
-                    </div>
-                    <div class="item-content">
-
-                        <h6 class="item-subtitle mbr-fonts-style mt-1 display-7"><strong>Mocha</strong></h6>
-                        <p class="mbr-text mbr-fonts-style mt-3 display-7">35 $</p>
-                    </div>
-                    <div class="mbr-section-btn item-footer mt-2">
-                        <a href=""
-                           class="btn btn-primary item-btn display-4" target="_self">
-                            <span class="mbrib-cart-add mbr-iconfont mbr-iconfont-btn"></span>Add to cart&nbsp;
-                        </a>
-                    </div>
-                </div>
-            </div>
-            <div class="item features-image сol-12 col-md-6 col-lg-4">
-                <div class="item-wrapper">
-                    <div class="item-img">
-                        <a href="page2.html">
-                            <img src="assets/images/giancarlo-duarte-rthw0pwclhw-unsplash-815x543.jpg"
-                                 alt="Coffee Shop" title="" data-slide-to="5" data-bs-slide-to="6">
-                        </a>
-                    </div>
-                    <div class="item-content">
-
-                        <h6 class="item-subtitle mbr-fonts-style mt-1 display-7"><strong>French Press</strong></h6>
-                        <p class="mbr-text mbr-fonts-style mt-3 display-7">55 $</p>
-                    </div>
-                    <div class="mbr-section-btn item-footer mt-2">
-                        <a href="page3.html"
-                           class="btn btn-primary item-btn display-4">
-                            <span class="mbrib-cart-add mbr-iconfont mbr-iconfont-btn"></span>Add to cart&nbsp;
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </div>
+        <partial name="_Product" model="Model" /></div>
 </section>

@@ -15,7 +15,8 @@ namespace CoffeeShop.Controllers
 
         public IActionResult Index()
         {
-            return View(_productRepository.GetTrendingProducts());
+            var trending = _productRepository.GetTrendingProducts();
+            return View(trending);
         }
 
         public IActionResult Privacy()

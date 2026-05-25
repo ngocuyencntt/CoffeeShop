@@ -47,60 +47,60 @@ namespace CoffeeShop.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Products");
+                    b.ToTable("Products", (string)null);
 
                     b.HasData(
                         new
                         {
                             Id = 1,
-                            Detail = "Lorem ipsum dolor sit amet.",
+                            Detail = "Lorem ipsum dolor sit amet, consectetur adipiscing\r\n                            elit. Proin euismod, velit vel bibendum bibendum, quam velit dictum nibh, quis facilisis\r\n                            lorem sem eget ante. Aliquam erat volutpat. Integer id semper leo. Sed tincidunt enim eget\r\n                            nulla varius, et tincidunt mauris ornare. Sed aliquet aliquet risus, vitae accumsan ligula\r\n                            congue eu. Sed euismod, risus a faucibus tempus, est erat malesuada augue, euismod euismod\r\n                            massa quam a magna. Integer id ante id ipsum tincidunt bibendum. Sed euismod, risus a\r\n                            faucibus tempus, est erat malesuada augue, euismod euismod massa quam a magna.",
                             ImageUrl = "/assets/images/jeremy-yap-jn-hagwe4yw-unsplash-815x1223.jpg",
-                            IsTrendingProduct = false,
+                            IsTrendingProduct = true,
                             Name = "Black Diamond Coffee",
                             Price = 25m
                         },
                         new
                         {
                             Id = 2,
-                            Detail = "Lorem ipsum dolor sit amet.",
+                            Detail = "Lorem ipsum dolor sit amet, consectetur adipiscing\r\n                            elit. Proin euismod, velit vel bibendum bibendum, quam velit dictum nibh, quis facilisis\r\n                            lorem sem eget ante. Aliquam erat volutpat. Integer id semper leo. Sed tincidunt enim eget\r\n                            nulla varius, et tincidunt mauris ornare. Sed aliquet aliquet risus, vitae accumsan ligula\r\n                            congue eu. Sed euismod, risus a faucibus tempus, est erat malesuada augue, euismod euismod\r\n                            massa quam a magna. Integer id ante id ipsum tincidunt bibendum. Sed euismod, risus a\r\n                            faucibus tempus, est erat malesuada augue, euismod euismod massa quam a magna.",
                             ImageUrl = "/assets/images/nathan-dumlao-nbjho6wmrww-unsplash-815x1223.jpg",
-                            IsTrendingProduct = false,
+                            IsTrendingProduct = true,
                             Name = "The Roasted Bean",
                             Price = 35m
                         },
                         new
                         {
                             Id = 3,
-                            Detail = "Lorem ipsum dolor sit amet.",
+                            Detail = "Lorem ipsum dolor sit amet, consectetur adipiscing\r\n                            elit. Proin euismod, velit vel bibendum bibendum, quam velit dictum nibh, quis facilisis\r\n                            lorem sem eget ante. Aliquam erat volutpat. Integer id semper leo. Sed tincidunt enim eget\r\n                            nulla varius, et tincidunt mauris ornare. Sed aliquet aliquet risus, vitae accumsan ligula\r\n                            congue eu. Sed euismod, risus a faucibus tempus, est erat malesuada augue, euismod euismod\r\n                            massa quam a magna. Integer id ante id ipsum tincidunt bibendum. Sed euismod, risus a\r\n                            faucibus tempus, est erat malesuada augue, euismod euismod massa quam a magna.",
                             ImageUrl = "/assets/images/mohammad-amirahmadi-tk2ifgn60xo-unsplash-815x1019.jpg",
-                            IsTrendingProduct = false,
+                            IsTrendingProduct = true,
                             Name = "Beanery Espresso",
                             Price = 45m
                         },
                         new
                         {
                             Id = 4,
-                            Detail = "Lorem ipsum dolor sit amet.",
+                            Detail = "Lorem ipsum dolor sit amet, consectetur adipiscing\r\n                            elit. Proin euismod, velit vel bibendum bibendum, quam velit dictum nibh, quis facilisis\r\n                            lorem sem eget ante. Aliquam erat volutpat. Integer id semper leo. Sed tincidunt enim eget\r\n                            nulla varius, et tincidunt mauris ornare. Sed aliquet aliquet risus, vitae accumsan ligula\r\n                            congue eu. Sed euismod, risus a faucibus tempus, est erat malesuada augue, euismod euismod\r\n                            massa quam a magna. Integer id ante id ipsum tincidunt bibendum. Sed euismod, risus a\r\n                            faucibus tempus, est erat malesuada augue, euismod euismod massa quam a magna.",
                             ImageUrl = "/assets/images/anna-bratiychuk-3w2aurzeesu-unsplash-815x1223.jpg",
-                            IsTrendingProduct = false,
+                            IsTrendingProduct = true,
                             Name = "Americano",
                             Price = 25m
                         },
                         new
                         {
                             Id = 5,
-                            Detail = "Lorem ipsum dolor sit amet.",
+                            Detail = "Lorem ipsum dolor sit amet, consectetur adipiscing\r\n                            elit. Proin euismod, velit vel bibendum bibendum, quam velit dictum nibh, quis facilisis\r\n                            lorem sem eget ante. Aliquam erat volutpat. Integer id semper leo. Sed tincidunt enim eget\r\n                            nulla varius, et tincidunt mauris ornare. Sed aliquet aliquet risus, vitae accumsan ligula\r\n                            congue eu. Sed euismod, risus a faucibus tempus, est erat malesuada augue, euismod euismod\r\n                            massa quam a magna. Integer id ante id ipsum tincidunt bibendum. Sed euismod, risus a\r\n                            faucibus tempus, est erat malesuada augue, euismod euismod massa quam a magna.",
                             ImageUrl = "/assets/images/tetiana-shyshkina-4lqjr8gu-bg-unsplash-815x1222.jpg",
-                            IsTrendingProduct = false,
+                            IsTrendingProduct = true,
                             Name = "Mocha",
                             Price = 35m
                         },
                         new
                         {
                             Id = 6,
-                            Detail = "Lorem ipsum dolor sit amet.",
+                            Detail = "Lorem ipsum dolor sit amet, consectetur adipiscing\r\n                            elit. Proin euismod, velit vel bibendum bibendum, quam velit dictum nibh, quis facilisis\r\n                            lorem sem eget ante. Aliquam erat volutpat. Integer id semper leo. Sed tincidunt enim eget\r\n                            nulla varius, et tincidunt mauris ornare. Sed aliquet aliquet risus, vitae accumsan ligula\r\n                            congue eu. Sed euismod, risus a faucibus tempus, est erat malesuada augue, euismod euismod\r\n                            massa quam a magna. Integer id ante id ipsum tincidunt bibendum. Sed euismod, risus a\r\n                            faucibus tempus, est erat malesuada augue, euismod euismod massa quam a magna.",
                             ImageUrl = "/assets/images/giancarlo-duarte-rthw0pwclhw-unsplash-815x543.jpg",
-                            IsTrendingProduct = false,
+                            IsTrendingProduct = true,
                             Name = "French Press",
                             Price = 55m
                         });
@@ -127,7 +127,7 @@ namespace CoffeeShop.Migrations
 
                     b.HasIndex("ProductId");
 
-                    b.ToTable("ShoppingCartItems");
+                    b.ToTable("ShoppingCartItems", (string)null);
                 });
 
             modelBuilder.Entity("CoffeeShop.Models.ShoppingCartItem", b =>
