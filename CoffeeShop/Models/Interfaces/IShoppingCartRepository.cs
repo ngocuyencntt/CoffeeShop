@@ -9,6 +9,6 @@ namespace CoffeeShop.Models.Interfaces
         List<ShoppingCartItem> GetAllShoppingCartItems();
         void ClearCart();
         decimal GetShoppingCartTotal();
-        public List<ShoppingCartItem> ShoppingCartItems { get; set; }
+        List<ShoppingCartItem> ShoppingCartItems { get; set; }
     }
 }

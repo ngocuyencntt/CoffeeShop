@@ -8,7 +8,8 @@ namespace CoffeeShop.Data
         public CoffeeshopDbContext(DbContextOptions<CoffeeshopDbContext> options) : base(options) { }
         public DbSet<Product> Products { get; set; }
         public DbSet<ShoppingCartItem> ShoppingCartItems { get; set; }
-
+        public DbSet<OrderDetail> OrderDetail { get; set; }
+        public DbSet<Order> Order {  get; set; }
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             base.OnModelCreating(modelBuilder);
